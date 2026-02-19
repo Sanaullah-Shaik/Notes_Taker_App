@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "id": "00f5",
+      "userName": "Shaiz",
+      "email": "shasha@gmail.com",
+      "password": "1234"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "9345",
+      "title": "Java Arrays",
+      "description": "Should learn intro of arrays, indexing, ways of defining arrays & basic programs.",
+      "priority": "medium",
+      "color": "blue",
+      "userId": "00f5",
+      "completed": false,
+      "createdAt": "2026-02-19T16:35:26.514Z"
+    },
+    {
+      "id": "5aaf",
+      "title": "React",
+      "description": "Intro of React, Npm, Npx, Components ",
+      "priority": "medium",
+      "color": "pink",
+      "userId": "00f5",
+      "completed": false,
+      "createdAt": "2026-02-19T16:37:11.991Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "fdf3",
+      "title": "My Intro",
+      "content": "My Name is Shashavali. ",
+      "color": "yellow",
+      "userId": "00f5",
+      "createdAt": "2026-02-19T16:56:17.854Z"
+    }
+  ]
+}
